@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #F4F0E6;
+  color: #211F1A;
+}
+
+.eyebrow {
+  @apply text-[11px] tracking-widest2 uppercase text-gold font-body font-medium;
+}
+
+.btn-gold {
+  @apply bg-gold text-charcoal px-7 py-3 text-xs tracking-widest2 uppercase font-body font-semibold hover:bg-goldDeep transition-colors duration-300;
+}
+
+.btn-outline-light {
+  @apply border border-cream/40 text-cream px-7 py-3 text-xs tracking-widest2 uppercase font-body font-semibold hover:bg-cream hover:text-charcoal transition-colors duration-300;
+}
+
+.link-arrow {
+  @apply inline-flex items-center gap-2 text-xs tracking-widest2 uppercase font-body font-semibold;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

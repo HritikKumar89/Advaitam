@@ -1,0 +1,12 @@
+const Destination = require("../models/Destination");
+
+const getDestinations = async (req, res) => {
+  try {
+    const destinations = await Destination.find();
+    res.json(destinations);
+  } catch (error) {
+    res.status(500).json({ message: error.message });
+  }
+};
+
+module.exports = { getDestinations };
